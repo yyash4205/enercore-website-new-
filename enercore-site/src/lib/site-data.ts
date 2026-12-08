@@ -5,7 +5,7 @@ export const company = {
   phone:     "+91 95604 57193",
   whatsapp:  "https://wa.me/+919560457193",
   email:     "sales@enercore.org",
-  address:   "B-1208, Ithum Towers, Sector 62, Noida, Uttar Pradesh 201309",
+  address:   "C-127, Suite 103, C Block Sector - 63, Noida, Uttar Pradesh",
   founded:   "2024",
   tagline:   "Powering India's Industrial Future with Clean, Reliable Solar Energy",
   siteUrl:   "https://www.enercore.co",
@@ -449,12 +449,6 @@ export const teamLeadership = [
     role:     "Director",
     iconName: "layers",
     bio:      "Oversees Enercore's operational and financial strategy, ensuring every project is executed with precision, transparency, and long-term value creation.",
-  },
-  {
-    name:     "Mr. Vivek Asthana",
-    role:     "Executive Director — Business Development",
-    iconName: "briefcase",
-    bio:      "Drives Enercore's business development across industrial and commercial segments, building long-term client partnerships and expanding the company's project pipeline.",
   },
   {
     name:     "Mr. Vikram Hans",
